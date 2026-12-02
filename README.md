@@ -18,8 +18,7 @@ A native C++ proxy DLL (`dinput8.dll`) mod that brings a true over-the-shoulder 
 3. Launch the game and press **`F5`** during gameplay to toggle Third-Person Perspective.
 
 ### Enabling Full Weapon Animations in Single-Player
-To get accurate weapon grips and animations in single-player (`v1.4.4`), open the in-game console and spawn the multiplayer (`_MP`) variants of the weapons using the `givedataitem` command (e.g. `givedataitem d_weapons.US.US_Thompson_MP`). See the mod pages on Nexus Mods or ModDB for the complete list of commands: https://www.nexusmods.com/brothersinarmshellshighway/mods/19?tab=description; https://www.moddb.com/games/brothers-in-arms-hells-highway/downloads/third-person-perspective1.
-
+To get accurate weapon grips and animations in single-player (`v1.4.4`), open the in-game console and spawn the multiplayer (`_MP`) variants of the weapons using the `givedataitem` command (e.g. `givedataitem d_weapons.US.US_Thompson_MP`). See the mod pages on Nexus Mods or ModDB for the complete list of commands
 ## How to Build from Source (For Developers & Moderators)
 This project is built as a standard 32-bit (`x86`) Windows DLL using **Microsoft Visual Studio** (C++ Desktop Development workload):
 
